@@ -187,3 +187,4 @@ claims.
 ```json
 { "allowPrivateAssets": false, "maxClaimBatch": 10 }
 ```
+
